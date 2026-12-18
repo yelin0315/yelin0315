@@ -3,8 +3,15 @@
 AI 에이전트와 데이터로 실제 문제를 푸는 서비스를 만듭니다.
 LLM이 그럴듯하게 틀리는 순간을 코드로 막는 일, **근거 있는 AI**에 관심이 많습니다.
 
-- 🔭 **지금**: LangGraph · PydanticAI 기반 AI 에이전트, RAG
-- 🌱 **관심**: 할루시네이션 방지와 출력 검증, 에듀테크, 공공 데이터 활용
+#### 🧭 Focus
+- 🤖 **Agentic Workflow** — LangGraph로 상태 · 분기 · 체크포인트를 설계한 멀티 스텝 AI 에이전트
+- 🧩 **Structured Output** — PydanticAI 스키마로 LLM 출력을 타입 단위로 고정
+- 📚 **RAG · Vector Search** — PDF와 공공 데이터(K-MOOC)를 임베딩해 근거 기반 답변
+- 🛡️ **Guardrails** — 정답 판정 · 출처 URL 대조를 코드로 처리해 할루시네이션 차단
+
+#### 📈 Next
+- MCP(Model Context Protocol) 기반 도구 연동
+- LLM 평가(Evals)로 에이전트 품질을 수치로 관리
 
 ### 🛠 Tech Stack
 
